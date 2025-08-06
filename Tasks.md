@@ -131,7 +131,6 @@ O output deste comando é uma árvore de diretórios com a seguinte estrutura:
 
 O arquivo `results.tsv` possui a seguinte estrutura:
 
-```
 | index | seqName          | dataset                               | score              | numHits |
 | ----- | ---------------- | ------------------------------------- | ------------------ | ------- |
 | 0     | EPI_ISL_10275102 | nextstrain/sars-cov-2/BA.2.86         | 0.8378274854609634 | 1520    |
@@ -143,7 +142,6 @@ O arquivo `results.tsv` possui a seguinte estrutura:
 | 6     | EPI_ISL_11821161 | nextstrain/sars-cov-2/BA.2.86         | 0.987256352385024  | 1805    |
 | 7     | EPI_ISL_11862313 | nextstrain/sars-cov-2/wuhan-hu-1/orfs | 0.8279302665039147 | 1532    |
 | 8     | EPI_ISL_11866150 | nextstrain/sars-cov-2/BA.2.86         | 0.9314094106616659 | 1699    |
-```
 
 Onde cada sequência é relacionada com um dataset. Já os arquivos `sequences.fasta` possuem as sequências que devem ser analisadas com cada dataset.
 
